@@ -1,0 +1,23 @@
+# 빌드 결과물
+build/
+*.o
+*.i
+*.s
+*.a
+*.so*
+*.elf
+*.bin
+a.out
+hello
+mycalStatic*
+mycalDynamic
+cpfile
+open_test
+# 테스트로 만든 파일
+aaa
+bbb
+# 비밀·개인 설정
+.env
+*.pem
+# 큰 데이터
+*.zip
